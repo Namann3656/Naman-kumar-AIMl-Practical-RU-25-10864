@@ -1,4 +1,4 @@
-# AIML-Practical-Piyush-Kumar-RU-25-10964
+# AIML-Practical-Naman-Kumar-RU-25-10864
 
 # Intro to AIML — Practicals 
 
